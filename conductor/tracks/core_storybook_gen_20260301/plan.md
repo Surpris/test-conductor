@@ -6,6 +6,8 @@
   - [ ] Create package.json and install dependencies (typescript, commander, ts-morph, @modelcontextprotocol/sdk)
   - [ ] Setup TypeScript configuration (tsconfig.json)
   - [ ] Setup testing environment (Vitest)
+  - [ ] Update .gitignore according to the technical stask applied by this project
+  - [ ] Create the initial version of README.md of this project
 - [ ] Task: Conductor - User Manual Verification 'Project Scaffolding' (Protocol in workflow.md)
 
 ## Phase 2: Component Analysis (ts-morph)
